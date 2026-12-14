@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.venv/
+__pycache__/
+*.tsbuildinfo
+.work/
+*.log
+.env*
+data/.*
+next-env.d.ts
+test-results/
+.vercel/
+.ruff_cache/

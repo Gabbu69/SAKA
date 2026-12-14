@@ -1,0 +1,9 @@
+.venv
+.work
+**/__pycache__
+docs
+tests
+data/*.log
+data/.*
+*.ps1
+*.cmd

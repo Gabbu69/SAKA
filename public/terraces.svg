@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 192" preserveAspectRatio="none" fill="none">
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fac76a"/><stop offset="1" stop-color="#ebce77" stop-opacity=".13"/></linearGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#0c392f" stop-opacity="0"/><stop offset="1" stop-color="#0c392f"/></linearGradient>
+<path id="left" d="M-8 86 Q45 75 109 96 T280 109"/>
+<path id="right" d="M269 72 Q174 77 129 107 T-20 132"/>
+<path id="hill" d="M-8 112C52 103 88 111 155 137 S248 153 270 150"/>
+<g id="palms" fill="#103e31"><path d="M0 0Q2-25-2-39Q3-30 3 0M-1-38q-13-4-17 10q7-8 17-10q-18-1-20 4Q-15-46-1-38q-7-10-15-9q11-5 15 9q1-12 10-13q-7 6-10 13q10-11 19-2q-8-3-19 2q13-2 16 9q-7-8-16-9q8 6 6 14q0-6-6-14"/></g>
+</defs>
+<circle cx="161" cy="63" r="32" fill="url(#sun)"/>
+<path d="M0 85L46 63 64 68 99 48 138 67 169 61 208 73 260 39V192H0" fill="#2c5640"/>
+<path d="M0 61Q48 82 69 75T128 80Q158 87 207 62L260 71V190H0" fill="#3d6749"/>
+<path d="M0 80Q53 72 107 91T260 105V192H0" fill="#1c503b"/>
+<g stroke="#94ae62" stroke-width=".85"><use href="#left"/><use href="#left" y="4"/><use href="#left" y="10"/><use href="#left" y="17"/></g>
+<path d="M269 72Q174 77 129 107T-20 132V192H269" fill="#24543a"/>
+<g stroke="#a4b76c"><use href="#right"/><use href="#right" y="4"/><use href="#right" y="10"/><use href="#right" y="18"/><use href="#right" y="28"/><use href="#right" y="40"/><use href="#right" y="54"/></g>
+<g fill="#103a2d"><path d="M63 105V89h24v16M56 91l10-9h17l11 9"/><path d="m33 111 1-34 2 34"/></g><path fill="#e8c271" d="M70 96h3v4h-3m7-4h4v4h-4"/>
+<use href="#palms" transform="translate(40 111) scale(1.35)"/><use href="#palms" transform="translate(53 111) scale(.82)"/><use href="#palms" transform="translate(227 80) scale(.62)"/>
+<path d="M-8 112C52 103 88 111 155 137S248 153 270 150V192H0" fill="#103f32"/>
+<g stroke="#77985d" stroke-width="1.2"><use href="#hill"/><use href="#hill" y="5"/><use href="#hill" y="13"/><use href="#hill" y="23"/><use href="#hill" y="36"/><use href="#hill" y="51"/></g>
+<path d="M118 25q6-1 9 4q1-6 7-8m-37 15q6-2 8 3q1-5 7-7m75-10q3-1 6 2q1-5 5-6" stroke="#a9ba78" stroke-linecap="round"/>
+<path fill="url(#fade)" d="M0 119h260v73H0z"/></svg>
