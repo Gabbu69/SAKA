@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "next build --webpack",
+    "build:portfolio": "node scripts/build-portfolio.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "node tests/check.mjs"

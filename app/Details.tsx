@@ -394,7 +394,12 @@ export function Sources({ db, stamp }: { db: Data; stamp: string }) {
           and requires twelve complete months per annual estimate. National
           estimates weight regional means by pixel count. WFP data are adapted
           under CC BY.{" "}
-          <a href="/map-license.txt" target="_blank">
+          <a
+            href={
+              (process.env.NEXT_PUBLIC_SAKA_BASE || "") + "/map-license.txt"
+            }
+            target="_blank"
+          >
             Map license
           </a>
           .

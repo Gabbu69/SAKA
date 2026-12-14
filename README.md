@@ -2,7 +2,7 @@
 
 Explore Philippine rice and corn production, harvested area, yield, farmgate prices and rainfall. Compare regions, inspect the underlying tables and test how accurately a model would have predicted past harvests and prices.
 
-[Read the case study](CASE_STUDY.md) · [Review the SQL](pipeline/prepare.sql) · [Inspect the forecasting code](pipeline/forecast.py)
+[Open the live dashboard](https://gabrielpaclibar.vercel.app/saka) · [Read the case study](CASE_STUDY.md) · [Review the SQL](pipeline/prepare.sql) · [Inspect the forecasting code](pipeline/forecast.py)
 
 ![SAKA national overview](docs/overview.png)
 
@@ -28,6 +28,8 @@ npm.cmd start -- -H 127.0.0.1 -p 3163
 Use `npm.cmd run dev` for development. Stop the production process before rebuilding. The Windows launcher stores its process ID in `.work/server.id`.
 
 ## Refresh and validate
+
+The Vercel demo uses a checked snapshot. Local refreshes do not change the public data. To prepare a new public version, run `npm.cmd run build:portfolio` and use the output path printed at the end. Copy `index.html`, `_next`, `map-license.txt`, `icon.svg` and `saka-preview.png` from that folder into the portfolio's `public/saka` folder and publish the reviewed changes. The static build uses the same React components and report code as the local server.
 
 ```powershell
 python -m venv .venv

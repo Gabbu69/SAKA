@@ -3,9 +3,11 @@ import "@fontsource-variable/manrope";
 import "./style.css";
 export const metadata = {
   metadataBase: new URL(
-    process.env.VERCEL_PROJECT_PRODUCTION_URL
-      ? "https://" + process.env.VERCEL_PROJECT_PRODUCTION_URL
-      : "http://127.0.0.1:3163",
+    process.env.SAKA_PORTFOLIO === "1"
+      ? "https://gabrielpaclibar.vercel.app"
+      : process.env.VERCEL_PROJECT_PRODUCTION_URL
+        ? "https://" + process.env.VERCEL_PROJECT_PRODUCTION_URL
+        : "http://127.0.0.1:3163",
   ),
   openGraph: {
     title: "SAKA | Rice and corn across the Philippines",
@@ -15,7 +17,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "/saka-preview.png",
+        url: (process.env.NEXT_PUBLIC_SAKA_BASE || "") + "/saka-preview.png",
         width: 1440,
         height: 754,
         alt: "SAKA dashboard with quarterly harvests and a map of Philippine crop production",

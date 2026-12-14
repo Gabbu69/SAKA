@@ -171,7 +171,7 @@ nav a[aria-current] svg {
 }
 .fields {
   margin-top: auto;
-  background: url("/terraces.svg") center bottom / 100% auto no-repeat;
+  background: url("./terraces.svg") center bottom / 100% auto no-repeat;
   min-height: 30px;
   height: 180px;
   opacity: 0.92;
